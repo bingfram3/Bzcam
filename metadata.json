@@ -1,0 +1,6 @@
+{
+  "name": "Optik Studio",
+  "description": "AI-powered pro Camera2 and OpenGL ES 3.2 computational camera engineered for TECNO Spark 30C (KL5) with 100+ adjustments, live color grading, presets, and reference-photo style matching.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
